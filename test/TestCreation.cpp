@@ -60,10 +60,10 @@ SCENARIO("Ecosystem and Organism creation") {
             REQUIRE(root.GetParts().GetCount() == 2);
          }
       #endif
-
-         REQUIRE(memoryState.Assert());
-         REQUIRE_FALSE(Allocator::CollectGarbage());
       }
    }
+
+   REQUIRE(memoryState.Assert());
+   REQUIRE_FALSE(Allocator::CollectGarbage());
 }
 
