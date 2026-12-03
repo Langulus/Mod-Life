@@ -27,6 +27,7 @@ private:
 
 public:
    Organism(Ecosystem const*, Neat const&);
+   ~Organism() override;
 
    bool Update(Time);
    void Refresh();

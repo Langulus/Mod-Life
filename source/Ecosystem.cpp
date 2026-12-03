@@ -23,6 +23,8 @@ Ecosystem::Ecosystem(Life const* producer, Neat const& descriptor)
 /// First stage destruction                                                   
 void Ecosystem::Teardown() {
    mOrganisms.Teardown();
+   ProducedFrom<Life>::Teardown();
+   Things::Part::Teardown();
 }
 
 /// Produce GUI elements in the system                                        

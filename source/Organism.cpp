@@ -20,6 +20,11 @@ Organism::Organism(Ecosystem const* producer, Neat const& descriptor)
    VERBOSE_LIFE("Initialized");
 }
 
+/// Organism destruction
+Organism::~Organism() {
+   mAnatomy.Reference(-1);
+}
+
 /// Organism update routine                                                   
 ///   @param deltaTime - time between updates                                 
 ///   @return false                                                           
