@@ -30,5 +30,5 @@ public:
    ~Organism() override;
 
    bool Update(Time);
-   void Refresh();
+   void Refresh() override;
 };
